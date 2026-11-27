@@ -944,7 +944,7 @@
     "Icon": "equipment_icon_hat_tier9",
     "Shops": [],
     "Name": "Sailor Hat",
-    "Desc": "A white sailor hat with striped accents. This simple hat is part of the school uniform at Odyssey Maritime School.",
+    "Desc": "A white sailor hat with striped accents. This simple hat is part of the uniform at Odyssey Maritime Academy.",
     "IsReleased": [
       true,
       true,
@@ -993,7 +993,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 70,
     "StatType": [
@@ -1413,7 +1413,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 70,
     "StatType": [
@@ -1818,7 +1818,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 70,
     "StatType": [
@@ -2223,7 +2223,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 70,
     "StatType": [
@@ -2668,7 +2668,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 70,
     "StatType": [
@@ -3083,7 +3083,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 70,
     "StatType": [
@@ -3508,11 +3508,11 @@
     "Tier": 10,
     "Icon": "equipment_icon_charm_tier10",
     "Shops": [],
-    "Name": "キーキャップトイ",
-    "Desc": "キーボードのキーキャップで作られたおもちゃ。カチッという感触がクセになる。",
+    "Name": "Keycap Toy",
+    "Desc": "A fidget toy made with a keycap from a keyboard. Nothing actually happens when it's pressed, but the satisfying clicking sound can calm down an anxious mind.",
     "IsReleased": [
       true,
-      false,
+      true,
       false
     ],
     "MaxLevel": 70,
@@ -3938,11 +3938,11 @@
     "Tier": 10,
     "Icon": "equipment_icon_watch_tier10",
     "Shops": [],
-    "Name": "スクリーンウォッチ",
-    "Desc": "タッチスクリーン付きの時計。世に出回るゲームを移植して起動することができるが、滑らかに動作させるのは流石に難しい。",
+    "Name": "Screen Watch",
+    "Desc": "A wristwatch with touch screen. It can port and run all sorts of games, but that's really the only thing it can do.",
     "IsReleased": [
       true,
-      false,
+      true,
       false
     ],
     "MaxLevel": 70,
@@ -4383,11 +4383,11 @@
     "Tier": 10,
     "Icon": "equipment_icon_necklace_tier10",
     "Shops": [],
-    "Name": "メモリネックレス",
-    "Desc": "装飾に偽装した記憶装置付きのネックレス。華やかな見た目とは裏腹に、秘密のデータが保存されているのかもしれない。",
+    "Name": "Memory Necklace",
+    "Desc": "A necklace with a storage unit disguised as a pendant. Its flashy exterior may be hiding some secrets inside.",
     "IsReleased": [
       true,
-      false,
+      true,
       false
     ],
     "MaxLevel": 70,
@@ -4590,7 +4590,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 1,
     "StatType": [],
@@ -4761,7 +4761,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 1,
     "StatType": [],
@@ -4932,7 +4932,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 1,
     "StatType": [],
@@ -5103,7 +5103,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 1,
     "StatType": [],
@@ -5274,7 +5274,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 1,
     "StatType": [],
@@ -5445,7 +5445,7 @@
     "IsReleased": [
       true,
       true,
-      false
+      true
     ],
     "MaxLevel": 1,
     "StatType": [],
@@ -5611,11 +5611,11 @@
     "Tier": 10,
     "Icon": "equipment_icon_charm_tier10_piece",
     "Shops": [],
-    "Name": "キーキャップトイの設計図",
-    "Desc": "装備を作ることができる図面。",
+    "Name": "Keycap Toy Blueprint",
+    "Desc": "A blueprint for creating equipment.",
     "IsReleased": [
       true,
-      false,
+      true,
       false
     ],
     "MaxLevel": 1,
@@ -5782,11 +5782,11 @@
     "Tier": 10,
     "Icon": "equipment_icon_watch_tier10_piece",
     "Shops": [],
-    "Name": "スクリーンウォッチの設計図",
-    "Desc": "装備を作ることができる図面。",
+    "Name": "Screen Watch Blueprint",
+    "Desc": "A blueprint for creating equipment.",
     "IsReleased": [
       true,
-      false,
+      true,
       false
     ],
     "MaxLevel": 1,
@@ -5953,16 +5953,187 @@
     "Tier": 10,
     "Icon": "equipment_icon_necklace_tier10_piece",
     "Shops": [],
-    "Name": "メモリネックレスの設計図",
-    "Desc": "装備を作ることができる図面。",
+    "Name": "Memory Necklace Blueprint",
+    "Desc": "A blueprint for creating equipment.",
     "IsReleased": [
       true,
-      false,
+      true,
       false
     ],
     "MaxLevel": 1,
     "StatType": [],
     "StatValue": [],
     "LevelUpFeedExp": 200
+  },
+  "501000": {
+    "Id": 501000,
+    "Category": "Hat",
+    "Rarity": "N",
+    "Tier": 0,
+    "Icon": "equipment_icon_hat_useall_piece",
+    "Shops": [],
+    "Name": "General Hat Blueprint",
+    "Desc": "A general blueprint for creating hats.",
+    "IsReleased": [
+      true,
+      true,
+      false
+    ],
+    "MaxLevel": 1,
+    "StatType": [],
+    "StatValue": [],
+    "LevelUpFeedExp": 1
+  },
+  "502000": {
+    "Id": 502000,
+    "Category": "Gloves",
+    "Rarity": "N",
+    "Tier": 0,
+    "Icon": "equipment_icon_gloves_useall_piece",
+    "Shops": [],
+    "Name": "General Gloves Blueprint",
+    "Desc": "A general blueprint for creating gloves.",
+    "IsReleased": [
+      true,
+      true,
+      false
+    ],
+    "MaxLevel": 1,
+    "StatType": [],
+    "StatValue": [],
+    "LevelUpFeedExp": 1
+  },
+  "503000": {
+    "Id": 503000,
+    "Category": "Shoes",
+    "Rarity": "N",
+    "Tier": 0,
+    "Icon": "equipment_icon_shoes_useall_piece",
+    "Shops": [],
+    "Name": "General Shoes Blueprint",
+    "Desc": "A general blueprint for creating shoes.",
+    "IsReleased": [
+      true,
+      true,
+      false
+    ],
+    "MaxLevel": 1,
+    "StatType": [],
+    "StatValue": [],
+    "LevelUpFeedExp": 1
+  },
+  "504000": {
+    "Id": 504000,
+    "Category": "Bag",
+    "Rarity": "N",
+    "Tier": 0,
+    "Icon": "equipment_icon_bag_useall_piece",
+    "Shops": [],
+    "Name": "General Bag Blueprint",
+    "Desc": "A general blueprint for creating bags.",
+    "IsReleased": [
+      true,
+      true,
+      false
+    ],
+    "MaxLevel": 1,
+    "StatType": [],
+    "StatValue": [],
+    "LevelUpFeedExp": 1
+  },
+  "505000": {
+    "Id": 505000,
+    "Category": "Badge",
+    "Rarity": "N",
+    "Tier": 0,
+    "Icon": "equipment_icon_badge_useall_piece",
+    "Shops": [],
+    "Name": "General Badge Blueprint",
+    "Desc": "A general blueprint for creating badges.",
+    "IsReleased": [
+      true,
+      true,
+      false
+    ],
+    "MaxLevel": 1,
+    "StatType": [],
+    "StatValue": [],
+    "LevelUpFeedExp": 1
+  },
+  "506000": {
+    "Id": 506000,
+    "Category": "Hairpin",
+    "Rarity": "N",
+    "Tier": 0,
+    "Icon": "equipment_icon_hairpin_useall_piece",
+    "Shops": [],
+    "Name": "General Hairpin Blueprint",
+    "Desc": "A general blueprint for creating hairpins.",
+    "IsReleased": [
+      true,
+      true,
+      false
+    ],
+    "MaxLevel": 1,
+    "StatType": [],
+    "StatValue": [],
+    "LevelUpFeedExp": 1
+  },
+  "507000": {
+    "Id": 507000,
+    "Category": "Charm",
+    "Rarity": "N",
+    "Tier": 0,
+    "Icon": "equipment_icon_charm_useall_piece",
+    "Shops": [],
+    "Name": "General Amulet Blueprint",
+    "Desc": "A general blueprint for creating amulets.",
+    "IsReleased": [
+      true,
+      true,
+      false
+    ],
+    "MaxLevel": 1,
+    "StatType": [],
+    "StatValue": [],
+    "LevelUpFeedExp": 1
+  },
+  "508000": {
+    "Id": 508000,
+    "Category": "Watch",
+    "Rarity": "N",
+    "Tier": 0,
+    "Icon": "equipment_icon_watch_useall_piece",
+    "Shops": [],
+    "Name": "General Wristwatch Blueprint",
+    "Desc": "A general blueprint for creating wristwatches.",
+    "IsReleased": [
+      true,
+      true,
+      false
+    ],
+    "MaxLevel": 1,
+    "StatType": [],
+    "StatValue": [],
+    "LevelUpFeedExp": 1
+  },
+  "509000": {
+    "Id": 509000,
+    "Category": "Necklace",
+    "Rarity": "N",
+    "Tier": 0,
+    "Icon": "equipment_icon_necklace_useall_piece",
+    "Shops": [],
+    "Name": "General Necklace Blueprint",
+    "Desc": "A general blueprint for creating necklaces.",
+    "IsReleased": [
+      true,
+      true,
+      false
+    ],
+    "MaxLevel": 1,
+    "StatType": [],
+    "StatValue": [],
+    "LevelUpFeedExp": 1
   }
 }
